@@ -1,0 +1,1 @@
+A comprehensive collection of reusable VHDL modules and packages designed to accelerate FPGA and ASIC development. This library provides a wide range of building blocks for memory management, signal processing, bus interfaces, timing, and synchronization. It is intended to simplify design tasks and promote code reuse in digital hardware projects.
